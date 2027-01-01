@@ -28,7 +28,7 @@ module "vpc_subnet" {
 
 
 module "marketing_vm" {
-  source         = "git::https://github.com/udjin10/yandex_compute_instance.git?ref=main"
+  source         = "git::https://github.com/udjin10/yandex_compute_instance.git?ref=0f41ce711a18cd1a0cb037f21ab3c4acc9257c8"
   env_name       = "develop" 
   network_id     = module.vpc_subnet.vpc_id
   subnet_zones   = ["ru-central1-a"]
@@ -53,7 +53,7 @@ module "marketing_vm" {
 }
 
 module "analytics_vm" {
-  source         = "git::https://github.com/udjin10/yandex_compute_instance.git?ref=main"
+  source         = "git::https://github.com/udjin10/yandex_compute_instance.git?ref=0f41ce711a18cd1a0cb037f21ab3c4acc9257c8"
   env_name       = "stage"
   network_id     = module.vpc_subnet.vpc_id
   subnet_zones   = ["ru-central1-a"]
