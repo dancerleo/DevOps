@@ -18,4 +18,8 @@ CKV_TF_1: "Ensure Terraform module sources use a commit hash", CKV_TF_2: "Ensure
 ![alt text](image.png)  
 ![alt text](image-1.png)  
 ![alt text](image-2.png)  
-![alt text](image-3.png)
+![alt text](image-3.png)  
+А вот далее вопрос, потому что при команде console файл блокировки не создался, и есть возможность выполнять apply. Вроде, на вебинаре подобное поведение тоже было обнаружено  
+![alt text](image-4.png)  
+
+### Задание 3
