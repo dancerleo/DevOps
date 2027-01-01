@@ -23,3 +23,5 @@ CKV_TF_1: "Ensure Terraform module sources use a commit hash", CKV_TF_2: "Ensure
 ![alt text](image-4.png)  
 
 ### Задание 3
+
+https://github.com/dancerleo/DevOps/pull/2
