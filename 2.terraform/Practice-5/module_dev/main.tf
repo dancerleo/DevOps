@@ -2,18 +2,19 @@ terraform {
   required_providers {
     yandex = {
       source = "yandex-cloud/yandex"
+      version = "~> 0.272.0"
     }
   }
   required_version = ">=1.8.4"
 }
 
-locals {
-  labels = length(keys(var.labels)) >0 ? var.labels: {
-    "env"=var.env_name
-    "project"="undefined"
+# locals {
+#   labels = length(keys(var.labels)) >0 ? var.labels: {
+#     "env"=var.env_name
+#     "project"="undefined"
 
-  }
-}
+#   }
+# }
 
 resource "yandex_vpc_network" "vpc" {
   name = var.env_name

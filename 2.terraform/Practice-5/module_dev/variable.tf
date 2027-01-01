@@ -30,8 +30,8 @@ variable "env_v4_cidr" {
   
 }
 
-variable "labels" {
-  description = "for dynamic block 'labels' "
-  type        = map(string)
-  default = {}
-}
+# variable "labels" {
+#   description = "for dynamic block 'labels' "
+#   type        = map(string)
+#   default = {}
+# }
